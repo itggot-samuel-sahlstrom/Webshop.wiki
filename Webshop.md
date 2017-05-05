@@ -9,6 +9,7 @@ Julia:
 Julia går andra året på musikhögskolan och letar efter ett bra ställe att köpa nya instrument på. Hon har letat överallt mer hittar inte ett bra ställe att beställa instrument hon spelar. Därför behöver hon ett enkelt sätt att köpa de instrument hon spelar.
 
 Daniel:
-Daniel är en sångare till ett band på fem medlemmar.
+Daniel är en sångare till ett band på fem medlemmar. Han är ganska ny till all utrustning och behöver hjälp med att välja rätt mikrofon och högtalare för att få den bästa kvaliteten.
 
 Linn:
+Linn är en pianist och skapar filmmusik till olika bolag. Och har pengar till ett nytt piano men är inte säker på vilket piano som är bäst. Priset oroar henne inte utan kvaliteten på pianot. Därför behöver hon ett ställe som hon kan kolla på nya instrument på.
